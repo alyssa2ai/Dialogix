@@ -25,3 +25,7 @@ pnpm-debug.log*
 .DS_Store
 .vscode/
 .idea/
+# secrets (added before laptop move)
+*.pem
+*.key
+token.json

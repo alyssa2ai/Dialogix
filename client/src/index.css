@@ -39,7 +39,7 @@ body {
   background-color: #010208 !important;
   height: 100%;
   overflow: hidden;
-  color: var(--text-1);
+  color: red;
   font-family: var(--font-mono);
   -webkit-font-smoothing: antialiased;
 }
